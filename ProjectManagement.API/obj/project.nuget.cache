@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "6k9pkJCap5Q=",
+  "success": true,
+  "projectFilePath": "/Volumes/Adam 1/Безіменний/ProjectManagement.API/ProjectManagement.API.csproj",
+  "expectedPackageFiles": [
+    "/Users/admn/.nuget/packages/microsoft.aspnetcore.openapi/10.0.16/microsoft.aspnetcore.openapi.10.0.16.nupkg.sha512",
+    "/Users/admn/.nuget/packages/microsoft.openapi/2.13.0/microsoft.openapi.2.13.0.nupkg.sha512"
+  ],
+  "logs": []
+}
