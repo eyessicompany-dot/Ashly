@@ -1,0 +1,12 @@
+/Volumes/Adam 1/Безіменний/ProjectManagement.Domain/bin/Debug/net10.0/ProjectManagement.Domain.deps.json
+/Volumes/Adam 1/Безіменний/ProjectManagement.Domain/bin/Debug/net10.0/ProjectManagement.Domain.dll
+/Volumes/Adam 1/Безіменний/ProjectManagement.Domain/bin/Debug/net10.0/ProjectManagement.Domain.pdb
+/Volumes/Adam 1/Безіменний/ProjectManagement.Domain/obj/Debug/net10.0/ProjectManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Adam 1/Безіменний/ProjectManagement.Domain/obj/Debug/net10.0/ProjectManagement.Domain.AssemblyInfoInputs.cache
+/Volumes/Adam 1/Безіменний/ProjectManagement.Domain/obj/Debug/net10.0/ProjectManagement.Domain.AssemblyInfo.cs
+/Volumes/Adam 1/Безіменний/ProjectManagement.Domain/obj/Debug/net10.0/ProjectManagement.Domain.csproj.CoreCompileInputs.cache
+/Volumes/Adam 1/Безіменний/ProjectManagement.Domain/obj/Debug/net10.0/ProjectManagement.Domain.sourcelink.json
+/Volumes/Adam 1/Безіменний/ProjectManagement.Domain/obj/Debug/net10.0/ProjectManagement.Domain.dll
+/Volumes/Adam 1/Безіменний/ProjectManagement.Domain/obj/Debug/net10.0/refint/ProjectManagement.Domain.dll
+/Volumes/Adam 1/Безіменний/ProjectManagement.Domain/obj/Debug/net10.0/ProjectManagement.Domain.pdb
+/Volumes/Adam 1/Безіменний/ProjectManagement.Domain/obj/Debug/net10.0/ref/ProjectManagement.Domain.dll
