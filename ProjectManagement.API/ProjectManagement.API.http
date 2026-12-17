@@ -4,3 +4,4 @@ GET {{ProjectManagement.API_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+ц
