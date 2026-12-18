@@ -16,3 +16,5 @@
 /Volumes/Adam 1/Безіменний/ProjectManagement.Infrastructure/obj/Debug/net10.0/refint/ProjectManagement.Infrastructure.dll
 /Volumes/Adam 1/Безіменний/ProjectManagement.Infrastructure/obj/Debug/net10.0/ProjectManagement.Infrastructure.pdb
 /Volumes/Adam 1/Безіменний/ProjectManagement.Infrastructure/obj/Debug/net10.0/ref/ProjectManagement.Infrastructure.dll
+/Volumes/Adam 1/Безіменний/ProjectManagement.Infrastructure/bin/Debug/net10.0/ProjectManagement.Infrastructure.runtimeconfig.json
+/Volumes/Adam 1/Безіменний/ProjectManagement.Infrastructure/obj/Debug/net10.0/ProjectManagement.Infrastructure.genruntimeconfig.cache
