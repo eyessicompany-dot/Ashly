@@ -1,7 +1,4 @@
-@ProjectManagement.API_HostAddress = http://localhost:5049
+@ProjectManagement_API_HostAddress = http://localhost:5049
 
-GET {{ProjectManagement.API_HostAddress}}/weatherforecast/
+GET {{ProjectManagement_API_HostAddress}}/weatherforecast/
 Accept: application/json
-
-###
-ц
