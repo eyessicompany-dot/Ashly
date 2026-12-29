@@ -8,6 +8,30 @@ using ProjectManagement.Infrastructure.Persistence;
 
 var builder = WebApplication.CreateBuilder(args);
 
+// Validate JWT configuration once at startup instead of returning HTTP 500 on requests.
+var jwtIssuer = builder.Configuration["Jwt:Issuer"];
+var jwtAudience = builder.Configuration["Jwt:Audience"];
+var jwtKey = builder.Configuration["Jwt:Key"];
+
+if (string.IsNullOrWhiteSpace(jwtIssuer) || string.IsNullOrWhiteSpace(jwtAudience))
+    throw new InvalidOperationException("Jwt:Issuer and Jwt:Audience must be configured.");
+
+if (string.IsNullOrWhiteSpace(jwtKey))
+    throw new InvalidOperationException("Jwt:Key is missing. Set it using .NET user secrets or the Jwt__Key environment variable.");
+
+byte[] jwtKeyBytes;
+try
+{
+    jwtKeyBytes = Convert.FromBase64String(jwtKey);
+}
+catch (FormatException)
+{
+    throw new InvalidOperationException("Jwt:Key must be a valid Base64 value.");
+}
+
+if (jwtKeyBytes.Length < 32)
+    throw new InvalidOperationException("Jwt:Key must decode to at least 32 bytes (256 bits).");
+
 // Database
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseNpgsql(
@@ -55,14 +79,10 @@ builder.Services
             ValidateLifetime = true,
             ValidateIssuerSigningKey = true,
 
-            ValidIssuer = builder.Configuration["Jwt:Issuer"],
-            ValidAudience = builder.Configuration["Jwt:Audience"],
+            ValidIssuer = jwtIssuer,
+            ValidAudience = jwtAudience,
 
-            IssuerSigningKey = new SymmetricSecurityKey(
-                Convert.FromBase64String(
-                    builder.Configuration["Jwt:Key"]!
-                )
-            ),
+            IssuerSigningKey = new SymmetricSecurityKey(jwtKeyBytes),
 
             ClockSkew = TimeSpan.Zero
         };
